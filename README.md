@@ -28,7 +28,9 @@ Currently, I’m learning **Java** and **Data Science**, while strengthening my 
 ### 💻 Technical Skills
 
 **Languages**
-- Java *(learning)*
+- Java 
+- Python
+- C++
 - HTML *(basic)*
 - CSS *(basic)*
 
@@ -74,6 +76,7 @@ Currently, I’m learning **Java** and **Data Science**, while strengthening my 
 ## 🌟 Projects
 
 > Currently focused on **learning-based and practice projects**.
+
 
 - **HTML & CSS Practice Projects** – Simple layouts and UI components  
 - **Java Practice Programs** – Beginner-level programs for logic building  
